@@ -4,227 +4,420 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Anmol Gajbhiye - Software Developer Portfolio">
-    <title>Anmol Gajbhiye | Developer Portfolio</title>
+
+    <title>Anmol Gajbhiye | Portfolio</title>
+
+    <meta name="description"
+          content="Portfolio of Anmol Gajbhiye, Electronics and Telecommunication Engineering student, aspiring software and technology professional.">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <nav class="navbar">
-        <a href="#home" class="logo">AG<span>.</span></a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">AG<span>.</span></a>
 
-    <header class="hero" id="home">
-        <div class="hero-content">
-            <p class="eyebrow">HELLO, I'M</p>
-            <h1>Anmol <span>Gajbhiye</span></h1>
-            <h2>Computer Engineering Student | Aspiring Software Developer</h2>
-            <p class="hero-description">
-                I enjoy building practical software solutions using Python,
-                AWS, databases and modern web technologies. I am passionate
-                about learning, problem-solving and developing applications
-                that address real-world needs.
-            </p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">Explore Projects</a>
-                <a href="#contact" class="btn secondary-btn">Contact Me</a>
-            </div>
-        </div>
-        <div class="hero-card">
-            <div class="profile-circle">AG</div>
-            <h3>Anmol Gajbhiye</h3>
-            <p>Software Development | Cloud | Python</p>
-            <div class="availability">● Open to Opportunities</div>
-        </div>
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Internships</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <section class="section" id="about">
-            <p class="section-tag">GET TO KNOW ME</p>
-            <h2 class="section-title">About Me</h2>
-            <div class="about-card">
-                <p>
-                    I am a final-year Computer Engineering student interested
-                    in software development, cloud computing and automation.
-                    I have worked on projects involving Python, AWS services,
-                    web development, retrieval-augmented generation and
-                    digital system design.
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+
+                <p class="intro">HELLO, I'M</p>
+
+                <h1>Anmol <span>Gajbhiye</span></h1>
+
+                <h2>Engineering Student | Technology Enthusiast</h2>
+
+                <p class="hero-description">
+                    Electronics and Telecommunication Engineering student
+                    passionate about programming, industrial automation,
+                    robotics and innovative technology solutions.
                 </p>
+
+                <div class="hero-buttons">
+                    <a href="#experience" class="btn primary-btn">
+                        Explore My Experience
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="hero-card">
+                <div class="profile-circle">AG</div>
+                <h3>Anmol Gajbhiye</h3>
+                <p>Engineering Student</p>
+                <p class="location">Pune, Maharashtra, India</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="section-label">INTRODUCTION</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-content">
                 <p>
-                    My experience includes developing backend components,
-                    working with cloud services, building prototypes and
-                    exploring automated software deployment. I continuously
-                    work on strengthening my technical skills through
-                    hands-on projects.
+                    I am an Electronics and Telecommunication Engineering
+                    student at Bharati Vidyapeeth's College of Engineering,
+                    Lavale, Pune.
+
+                    I have practical exposure to Python programming,
+                    industrial automation, PLC systems, robotics,
+                    drone development and database technologies.
+
+                    I enjoy working on technology-driven challenges,
+                    learning new tools and developing practical solutions.
                 </p>
             </div>
         </section>
 
-        <section class="section" id="skills">
-            <p class="section-tag">WHAT I WORK WITH</p>
-            <h2 class="section-title">Technical Skills</h2>
+        <!-- Education Section -->
+        <section id="education" class="section alternate-section">
+            <div class="section-heading">
+                <p class="section-label">ACADEMIC BACKGROUND</p>
+                <h2>Education</h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-card">
+                    <span class="date">2023 – 2027</span>
+                    <h3>Bharati Vidyapeeth's College of Engineering</h3>
+                    <p>Lavale, Pune</p>
+                    <p>
+                        Bachelor's Degree in Electronics and
+                        Telecommunication Engineering
+                    </p>
+                    <strong>SGPA: 7.50 / 10</strong>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="date">2022 – 2023</span>
+                    <h3>Delhi Public School</h3>
+                    <p>Bhilai, Chhattisgarh</p>
+                    <p>Higher Secondary School – Grade 12 (CBSE)</p>
+                    <strong>Percentage: 64.8%</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Internship Section -->
+        <section id="experience" class="section">
+            <div class="section-heading">
+                <p class="section-label">PRACTICAL EXPERIENCE</p>
+                <h2>Internships</h2>
+            </div>
+
+            <div class="card-grid">
+
+                <article class="info-card">
+                    <span class="date">2026</span>
+                    <h3>Symbiosis Skills and Professional University</h3>
+                    <h4>Intern</h4>
+
+                    <ul>
+                        <li>
+                            Gained hands-on experience in pneumatic
+                            and hydraulic system design, industrial
+                            automation and Siemens PLC programming
+                            and simulation.
+                        </li>
+
+                        <li>
+                            Worked on automated item-sorting processes
+                            and industrial control applications.
+                        </li>
+
+                        <li>
+                            Gained exposure to SCARA, KUKA and FANUC
+                            robots for pick-and-place and automated
+                            operations.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <span class="date">2025</span>
+                    <h3>Bluestock Fintech</h3>
+                    <h4>SDE Intern</h4>
+
+                    <ul>
+                        <li>
+                            Developed an IPO Web Platform with a REST API
+                            to reduce dependency on third-party tools.
+                        </li>
+
+                        <li>
+                            Worked on financial data extraction and
+                            processing using APIs and Python.
+                        </li>
+
+                        <li>
+                            Worked with financial metrics and SQL-based
+                            data storage to support financial analysis
+                            workflows.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <span class="date">2024</span>
+                    <h3>Skyline Space</h3>
+                    <h4>Project Trainee</h4>
+
+                    <ul>
+                        <li>
+                            Gained practical experience in drone design
+                            and aerodynamic analysis.
+                        </li>
+
+                        <li>
+                            Worked on creating a functional drone using
+                            AutoCAD and SolidWorks.
+                        </li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section alternate-section">
+            <div class="section-heading">
+                <p class="section-label">MY EXPERTISE</p>
+                <h2>Technical Skills</h2>
+            </div>
+
             <div class="skills-grid">
+
                 <div class="skill-card">
-                    <h3>Programming</h3>
-                    <p>Python · C++ · Java · SQL</p>
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>C++</span>
+                        <span>SQL</span>
+                    </div>
                 </div>
+
                 <div class="skill-card">
-                    <h3>Cloud & DevOps</h3>
-                    <p>AWS · Amazon S3 · AWS Lambda · Amazon Polly · Git · GitHub</p>
+                    <h3>Industrial Automation</h3>
+                    <div class="skill-tags">
+                        <span>PLC</span>
+                        <span>KUKA Robot</span>
+                        <span>SCARA Robot</span>
+                        <span>FANUC Robot</span>
+                    </div>
                 </div>
+
                 <div class="skill-card">
-                    <h3>Web Technologies</h3>
-                    <p>HTML · CSS · JavaScript · REST APIs</p>
+                    <h3>Software and Tools</h3>
+                    <div class="skill-tags">
+                        <span>AutoCAD</span>
+                        <span>TIA Portal</span>
+                        <span>KUKA.Sim</span>
+                        <span>MELSOFT RT ToolBox3</span>
+                        <span>MySQL</span>
+                        <span>Power BI</span>
+                    </div>
                 </div>
-                <div class="skill-card">
-                    <h3>Tools & Technologies</h3>
-                    <p>VS Code · MySQL · Streamlit · FAISS · OpenCV</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="projects">
-            <p class="section-tag">WHAT I'VE BUILT</p>
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <span class="project-number">01</span>
-                    <h3>VoiceForge – Text-to-Speech Application</h3>
-                    <p>
-                        Developed a cloud-based text-to-speech application
-                        using Amazon Polly, AWS Lambda, API Gateway, S3 and
-                        DynamoDB to generate and store speech audio.
-                    </p>
-                    <div class="tags">
-                        <span>Python</span><span>AWS</span><span>Amazon Polly</span>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <span class="project-number">02</span>
-                    <h3>AI-Powered Lost and Found System</h3>
-                    <p>
-                        Developed an AWS-based lost and found application
-                        concept for submitting item details and images,
-                        with cloud storage and DynamoDB record management.
-                    </p>
-                    <div class="tags">
-                        <span>Python</span><span>AWS S3</span><span>DynamoDB</span>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <span class="project-number">03</span>
-                    <h3>AI Document Assistant</h3>
-                    <p>
-                        Built a PDF question-answering application using
-                        retrieval-augmented generation, document chunking,
-                        embeddings and similarity search.
-                    </p>
-                    <div class="tags">
-                        <span>Python</span><span>Streamlit</span><span>FAISS</span><span>RAG</span>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <span class="project-number">04</span>
-                    <h3>Compact SRAM BIST Using March Algorithm</h3>
-                    <p>
-                        Working on a March-based memory built-in self-test
-                        architecture for detecting faults in a 4×4 SRAM
-                        array through RTL modelling and simulation.
-                    </p>
-                    <div class="tags">
-                        <span>Digital Design</span><span>SRAM</span><span>MBIST</span>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <span class="project-number">05</span>
-                    <h3>Drone-Based Mine Detection System</h3>
-                    <p>
-                        Contributed to the design of an advanced drone-based
-                        system for identifying potential mine threats and
-                        supporting mine neutralization.
-                    </p>
-                    <div class="tags">
-                        <span>Drone Technology</span><span>DIPEX</span>
-                    </div>
-                </article>
 
             </div>
         </section>
 
-        <section class="section" id="experience">
-            <p class="section-tag">MY JOURNEY</p>
-            <h2 class="section-title">Experience & Achievements</h2>
+        <!-- Achievements Section -->
+        <section id="achievements" class="section">
+            <div class="section-heading">
+                <p class="section-label">RECOGNITION</p>
+                <h2>Competitions & Achievements</h2>
+            </div>
 
-            <div class="timeline-item">
-                <h3>Software Development Intern – Bluestock Fintech</h3>
-                <p class="timeline-description">
-                    Worked on an IPO web application, contributing to backend
-                    components using Python and Django.
+            <div class="card-grid">
+
+                <article class="info-card achievement-card">
+                    <span class="date">2024</span>
+                    <h3>Smart India Hackathon – Grand Finalist</h3>
+
+                    <p>
+                        Problem Statement: Indigenous Logistics Drones
+                        to Enhance Operational and Logistic Capability.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Designed a quadrotor drone for ITBP missions,
+                            supporting surveillance and medical delivery
+                            in remote, high-altitude terrain.
+                        </li>
+
+                        <li>
+                            Evolved the design from quadcopter to
+                            hexacopter, targeting 1–1.5 kg payload
+                            capacity and 20–25 minutes of flight endurance.
+                        </li>
+
+                        <li>
+                            Built a Firebase-based dashboard for
+                            mission planning, validated by the
+                            ITBP Director General.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="info-card achievement-card">
+                    <span class="date">2025</span>
+                    <h3>DIPEX – Grand Finalist</h3>
+
+                    <p>
+                        Problem Statement: Advanced Drone System for
+                        Mine Detection and Neutralization.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Worked on an EMP-based neutralization
+                            concept for non-contact disabling of
+                            detected threats.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="info-card achievement-card">
+                    <span class="date">2015</span>
+                    <h3>23rd National Children's Science Congress</h3>
+
+                    <p><strong>Winner</strong></p>
+
+                    <p>
+                        Problem Statement: Understanding Weather
+                        and Climate.
+                    </p>
+
+                    <ul>
+                        <li>
+                            Studied the Banyan tree as a natural
+                            indicator of weather and climate patterns
+                            through observations of growth, leaves
+                            and seasonal behaviour.
+                        </li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section alternate-section">
+            <div class="section-heading">
+                <p class="section-label">CONTINUOUS LEARNING</p>
+                <h2>Certifications</h2>
+            </div>
+
+            <div class="certification-list">
+                <div class="certification-item">
+                    Advanced Robotics and Industry Automation
+                    <span>SSPU</span>
+                </div>
+
+                <div class="certification-item">
+                    Mechatronics System Design
+                    <span>SSPU</span>
+                </div>
+
+                <div class="certification-item">
+                    Computer Vision using Python
+                    <span>Programming Hub</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extra Curricular Section -->
+        <section class="section">
+            <div class="section-heading">
+                <p class="section-label">BEYOND ACADEMICS</p>
+                <h2>Extra-Curricular Activities</h2>
+            </div>
+
+            <div class="activity-grid">
+                <div class="activity-card">International Model United Nations – Delegate and Member</div>
+                <div class="activity-card">Professional Swimmer</div>
+                <div class="activity-card">Professional Table Tennis Player</div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="section-label">GET IN TOUCH</p>
+                <h2>Let's Connect</h2>
+                <p>
+                    Feel free to contact me for professional
+                    opportunities and collaborations.
                 </p>
             </div>
 
-            <div class="timeline-item">
-                <h3>Industrial Automation Internship</h3>
-                <p class="timeline-description">
-                    Gained practical exposure to PLC simulation, pneumatics,
-                    hydraulics, conveyor automation, SCARA systems and
-                    industrial robotic applications.
-                </p>
+            <div class="contact-details">
+
+                <a href="mailto:anmol2004@gmail.com">
+                    ✉ anmol2004@gmail.com
+                </a>
+
+                <a href="tel:+917389423424">
+                    ☎ +91 7389423424
+                </a>
+
+                <p>📍 Pune, Maharashtra, India</p>
+
             </div>
 
-            <div class="timeline-item">
-                <h3>DIPEX – Grand Finalist | 2025</h3>
-                <p class="timeline-description">
-                    Recognized as a Grand Finalist for the project:
-                    Advanced Drone System for Mine Detection and Neutralization.
-                </p>
+            <div class="social-links">
+                <a href="https://github.com/Anmol758"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
             </div>
         </section>
 
-        <section class="section education-section" id="education">
-            <p class="section-tag">ACADEMIC BACKGROUND</p>
-            <h2 class="section-title">Education</h2>
-            <div class="about-card">
-                <h3>Bachelor's Degree in Computer Engineering</h3>
-                <p>College: Add your exact college name</p>
-                <p>Graduation: Add your expected graduation year</p>
-            </div>
-        </section>
-
-        <section class="contact-section" id="contact">
-            <p class="section-tag">LET'S CONNECT</p>
-            <h2 class="section-title">Get In Touch</h2>
-            <p>
-                Interested in software development, cloud computing and
-                technology opportunities. Feel free to connect.
-            </p>
-            <div class="contact-links">
-                <a href="mailto:YOUR_EMAIL@example.com">Email</a>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
-            </div>
-        </section>
     </main>
 
+    <!-- Footer -->
     <footer>
-        <p>© <span id="year"></span> Anmol Gajbhiye. Built with HTML, CSS and JavaScript.</p>
-        <p class="footer-note">Deployed using AWS S3 and CI/CD automation.</p>
+        <p>
+            © <span id="year"></span> Anmol Gajbhiye.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed with HTML, CSS and JavaScript.</p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
