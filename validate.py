@@ -1,26 +1,60 @@
 
 from pathlib import Path
+import sys
+
+REQUIRED_FILES = [
+    "index.html",
+    "style.css",
+    "script.js"
+]
+
+REQUIRED_CONTENT = [
+    "Anmol",
+    "Gajbhiye",
+    "About Me",
+    "Technical Skills",
+    "Featured Projects",
+    "Experience",
+    "Education",
+    "Get In Touch"
+]
+
 
 def validate_website():
-    file_path = Path("index.html")
+    print("Starting portfolio website validation...")
 
-    if not file_path.exists():
-        raise FileNotFoundError("index.html is missing!")
+    for filename in REQUIRED_FILES:
+        file_path = Path(filename)
 
-    content = file_path.read_text(encoding="utf-8")
+        if not file_path.exists():
+            print(f"FAILED: {filename} is missing.")
+            sys.exit(1)
 
-    required_items = [
-        "<html",
-        "<title>",
-        "CloudDeploy",
-        "Version 1.0"
-    ]
+        if file_path.stat().st_size == 0:
+            print(f"FAILED: {filename} is empty.")
+            sys.exit(1)
 
-    for item in required_items:
-        if item not in content:
-            raise ValueError(f"Missing required content: {item}")
+        print(f"PASSED: {filename} exists.")
 
-    print("SUCCESS: Website validation passed!")
+    html = Path("index.html").read_text(encoding="utf-8")
+
+    for item in REQUIRED_CONTENT:
+        if item not in html:
+            print(f"FAILED: Required content missing: {item}")
+            sys.exit(1)
+
+    if 'href="style.css"' not in html:
+        print("FAILED: CSS file is not linked.")
+        sys.exit(1)
+
+    if 'src="script.js"' not in html:
+        print("FAILED: JavaScript file is not linked.")
+        sys.exit(1)
+
+    print("--------------------------------")
+    print("SUCCESS: All validation checks passed!")
+    print("Portfolio is ready for deployment.")
+
 
 if __name__ == "__main__":
     validate_website()
