@@ -34,6 +34,7 @@ aria-expanded="false">☰</button>
 <li><a href="#about">About</a></li>
 <li><a href="#projects">Projects</a></li>
 <li><a href="#experience">Experience</a></li>
+<li><a href="#education">Education</a></li>
 <li><a href="#skills">Skills</a></li>
 <li><a href="#achievements">Achievements</a></li>
 <li><a href="#contact">Contact</a></li>
@@ -41,6 +42,7 @@ aria-expanded="false">☰</button>
 
 </nav>
 </header>
+
 
 <main>
 
@@ -87,6 +89,7 @@ src="./profil.e.jpg"
 alt="Anmol Gajbhiye Profile Photo"
 class="profile-image"
 id="profileImage"
+onerror="this.style.display='none'; document.getElementById('imageFallback').style.display='flex';"
 >
 
 <div class="profile-fallback" id="imageFallback">
@@ -643,15 +646,9 @@ GitHub profile
 
 <!-- FOOTER -->
 <footer>
-
-<p>
-© <span id="year"></span> Anmol Gajbhiye
-</p>
-
+<p>© <span id="year"></span> Anmol Gajbhiye</p>
 </footer>
 
-
-<!-- JAVASCRIPT -->
 <script src="script.js"></script>
 
 </body>
