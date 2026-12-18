@@ -958,3 +958,30 @@ footer p {
     }
 
 }
+.profile-image-wrapper {
+    width: 180px;
+    height: 180px;
+    min-width: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.2);
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    .profile-image-wrapper {
+        width: 155px;
+        height: 155px;
+        min-width: 155px;
+    }
+}
