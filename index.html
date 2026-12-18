@@ -4,64 +4,227 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CloudDeploy - AWS CI/CD Demo</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #eef3f9;
-            color: #172b4d;
-            text-align: center;
-        }
-        header {
-            background: #142d4e;
-            color: white;
-            padding: 25px;
-        }
-        main {
-            max-width: 650px;
-            margin: 70px auto;
-            padding: 35px;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px #0001;
-        }
-        .status {
-            color: #16834a;
-            font-weight: bold;
-        }
-        .version {
-            margin-top: 25px;
-            padding: 15px;
-            background: #edf3ff;
-            border-radius: 10px;
-        }
-        footer {
-            margin-top: 40px;
-            color: #68778d;
-        }
-    </style>
+    <meta name="description" content="Anmol Gajbhiye - Software Developer Portfolio">
+    <title>Anmol Gajbhiye | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>CloudDeploy</h1>
-        <p>AWS Automated Website Deployment</p>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">AG<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">HELLO, I'M</p>
+            <h1>Anmol <span>Gajbhiye</span></h1>
+            <h2>Computer Engineering Student | Aspiring Software Developer</h2>
+            <p class="hero-description">
+                I enjoy building practical software solutions using Python,
+                AWS, databases and modern web technologies. I am passionate
+                about learning, problem-solving and developing applications
+                that address real-world needs.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">Explore Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <div class="profile-circle">AG</div>
+            <h3>Anmol Gajbhiye</h3>
+            <p>Software Development | Cloud | Python</p>
+            <div class="availability">● Open to Opportunities</div>
+        </div>
     </header>
 
     <main>
-        <h2>Welcome to My CI/CD Project!</h2>
-        <p>This website is hosted on Amazon S3.</p>
+        <section class="section" id="about">
+            <p class="section-tag">GET TO KNOW ME</p>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card">
+                <p>
+                    I am a final-year Computer Engineering student interested
+                    in software development, cloud computing and automation.
+                    I have worked on projects involving Python, AWS services,
+                    web development, retrieval-augmented generation and
+                    digital system design.
+                </p>
+                <p>
+                    My experience includes developing backend components,
+                    working with cloud services, building prototypes and
+                    exploring automated software deployment. I continuously
+                    work on strengthening my technical skills through
+                    hands-on projects.
+                </p>
+            </div>
+        </section>
 
-        <p class="status">● Website is Live</p>
+        <section class="section" id="skills">
+            <p class="section-tag">WHAT I WORK WITH</p>
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <p>Python · C++ · Java · SQL</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Cloud & DevOps</h3>
+                    <p>AWS · Amazon S3 · AWS Lambda · Amazon Polly · Git · GitHub</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Web Technologies</h3>
+                    <p>HTML · CSS · JavaScript · REST APIs</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools & Technologies</h3>
+                    <p>VS Code · MySQL · Streamlit · FAISS · OpenCV</p>
+                </div>
+            </div>
+        </section>
 
-        <div class="version">
-            <h3>Version 1.0</h3>
-            <p>First successful deployment using GitHub Actions.</p>
-        </div>
+        <section class="section" id="projects">
+            <p class="section-tag">WHAT I'VE BUILT</p>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
 
-        <footer>
-            Built with Python, GitHub Actions and AWS S3
-        </footer>
+                <article class="project-card">
+                    <span class="project-number">01</span>
+                    <h3>VoiceForge – Text-to-Speech Application</h3>
+                    <p>
+                        Developed a cloud-based text-to-speech application
+                        using Amazon Polly, AWS Lambda, API Gateway, S3 and
+                        DynamoDB to generate and store speech audio.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span><span>AWS</span><span>Amazon Polly</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-number">02</span>
+                    <h3>AI-Powered Lost and Found System</h3>
+                    <p>
+                        Developed an AWS-based lost and found application
+                        concept for submitting item details and images,
+                        with cloud storage and DynamoDB record management.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span><span>AWS S3</span><span>DynamoDB</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-number">03</span>
+                    <h3>AI Document Assistant</h3>
+                    <p>
+                        Built a PDF question-answering application using
+                        retrieval-augmented generation, document chunking,
+                        embeddings and similarity search.
+                    </p>
+                    <div class="tags">
+                        <span>Python</span><span>Streamlit</span><span>FAISS</span><span>RAG</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-number">04</span>
+                    <h3>Compact SRAM BIST Using March Algorithm</h3>
+                    <p>
+                        Working on a March-based memory built-in self-test
+                        architecture for detecting faults in a 4×4 SRAM
+                        array through RTL modelling and simulation.
+                    </p>
+                    <div class="tags">
+                        <span>Digital Design</span><span>SRAM</span><span>MBIST</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <span class="project-number">05</span>
+                    <h3>Drone-Based Mine Detection System</h3>
+                    <p>
+                        Contributed to the design of an advanced drone-based
+                        system for identifying potential mine threats and
+                        supporting mine neutralization.
+                    </p>
+                    <div class="tags">
+                        <span>Drone Technology</span><span>DIPEX</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <p class="section-tag">MY JOURNEY</p>
+            <h2 class="section-title">Experience & Achievements</h2>
+
+            <div class="timeline-item">
+                <h3>Software Development Intern – Bluestock Fintech</h3>
+                <p class="timeline-description">
+                    Worked on an IPO web application, contributing to backend
+                    components using Python and Django.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Industrial Automation Internship</h3>
+                <p class="timeline-description">
+                    Gained practical exposure to PLC simulation, pneumatics,
+                    hydraulics, conveyor automation, SCARA systems and
+                    industrial robotic applications.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>DIPEX – Grand Finalist | 2025</h3>
+                <p class="timeline-description">
+                    Recognized as a Grand Finalist for the project:
+                    Advanced Drone System for Mine Detection and Neutralization.
+                </p>
+            </div>
+        </section>
+
+        <section class="section education-section" id="education">
+            <p class="section-tag">ACADEMIC BACKGROUND</p>
+            <h2 class="section-title">Education</h2>
+            <div class="about-card">
+                <h3>Bachelor's Degree in Computer Engineering</h3>
+                <p>College: Add your exact college name</p>
+                <p>Graduation: Add your expected graduation year</p>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <p class="section-tag">LET'S CONNECT</p>
+            <h2 class="section-title">Get In Touch</h2>
+            <p>
+                Interested in software development, cloud computing and
+                technology opportunities. Feel free to connect.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:YOUR_EMAIL@example.com">Email</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </section>
     </main>
+
+    <footer>
+        <p>© <span id="year"></span> Anmol Gajbhiye. Built with HTML, CSS and JavaScript.</p>
+        <p class="footer-note">Deployed using AWS S3 and CI/CD automation.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
