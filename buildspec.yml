@@ -6,23 +6,22 @@ phases:
     runtime-versions:
       python: 3.11
     commands:
-      - echo "Installing project dependencies"
+      - echo "Preparing Python environment"
+      - python --version
 
   pre_build:
     commands:
-      - echo "Starting website deployment"
-      - python --version
+      - echo "Starting portfolio website CI/CD pipeline"
+      - echo "Checking source files"
 
   build:
     commands:
-      - echo "Validating website files"
+      - echo "Running Python validation"
       - python validate.py
-      - echo "Website validation successful"
 
   post_build:
     commands:
-      - echo "Website build completed successfully"
-
-artifacts:
-  files:
-    - index.html
+      - echo "Validation successful"
+      - echo "Deploying portfolio website to private S3"
+      - aws s3 sync . s3://$S3_BUCKET/ --delete --exclude ".git/*" --exclude "buildspec.yml" --exclude "validate.py" --exclude "requirements.txt" --exclude "README.md" --exclude ".gitignore"
+      - echo "Portfolio deployment completed successfully"
