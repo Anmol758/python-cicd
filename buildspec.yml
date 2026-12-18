@@ -1,0 +1,28 @@
+
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.11
+    commands:
+      - echo "Installing project dependencies"
+
+  pre_build:
+    commands:
+      - echo "Starting website deployment"
+      - python --version
+
+  build:
+    commands:
+      - echo "Validating website files"
+      - python validate.py
+      - echo "Website validation successful"
+
+  post_build:
+    commands:
+      - echo "Website build completed successfully"
+
+artifacts:
+  files:
+    - index.html
