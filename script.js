@@ -38,3 +38,16 @@ fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated`)
       </a>`).join('');
   })
   .catch(() => { grid.innerHTML = '<p class="muted">Repositories could not be loaded right now. Browse them directly on GitHub.</p>'; });
+
+const profileImage = document.getElementById("profileImage");
+const imageFallback = document.getElementById("imageFallback");
+
+profileImage.addEventListener("error", function () {
+    profileImage.style.display = "none";
+    imageFallback.style.display = "flex";
+});
+
+profileImage.addEventListener("load", function () {
+    profileImage.style.display = "block";
+    imageFallback.style.display = "none";
+});
